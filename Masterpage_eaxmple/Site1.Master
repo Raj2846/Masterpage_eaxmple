@@ -1,0 +1,40 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="Masterpage_eaxmple.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="logo">
+            Campus Hub
+        </div>
+        
+        <div>
+            <asp:Label ID="lblWelcome" runat="server" />
+            <asp:Button ID="btnLogout" runat="server" Text="Logout" Visible="false" OnClick="btnLogout_Click" />
+        </div>
+
+        <div class="menu">
+            <a href="Home.aspx">Home</a>
+            <a href="About.aspx">About</a>
+            <a href="Studentaspx.aspx">Student</a>
+            <a href="Contact.aspx">Contact</a>
+        </div>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+
+        <div class="footer">
+            &copy; 2023 Campus Hub. All rights reserved.
+        </div>
+    </form>
+</body>
+</html>
